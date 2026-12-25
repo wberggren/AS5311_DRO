@@ -7,5 +7,5 @@ Aliexpress. The strips are adhesive and can be glued to the moving part to be
 measured. The strips are normally supplied with a ss self adhesive protection 
 strip for protection and easy cleaning. The advantage of these AS5211 sensors 
 is that they are tiny 7x7x2 mm. This allows for a very compact sensor construction.
-An 1.3 mm Oled is used to display the measurement. The only control is a reset 
+An 1.3 inch Oled is used to display the measurement. The only control is a reset 
 button to zero the display. Power supply is 5V.
